@@ -22,7 +22,7 @@ My primary interests include medical image analysis, computationally efficient M
 - Seven-class skin lesion classification using MobileNetV2 and TensorFlow.
 - Investigating class imbalance and leak-free evaluation.
 - Applied Grad-CAM for model interpretability.
-- Test Accuracy: **78.53%** | Macro-F1: **63.20%**.
+- Test Accuracy: **78.53%**
 
 **Autonomous Submarine Navigation**
 
